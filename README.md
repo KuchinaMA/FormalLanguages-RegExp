@@ -11,8 +11,8 @@
 ### Клонирование репозитория
 
 ```
-git clone ...
-cd ...
+git clone https://github.com/KuchinaMA/FormalLanguages-RegExp.git
+cd RegExpr
 ```
 
 ### Сборка проекта
